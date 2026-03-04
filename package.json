@@ -1,0 +1,13 @@
+{
+  "name": "mock-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["mock", "api", "server"],
+  "author": "",
+  "license": "ISC",
+  "description": "A lightweight mock API server that serves canned JSON responses from a directory structure."
+}

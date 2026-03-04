@@ -1,0 +1,4 @@
+{
+  "status": 201,
+  "body": { "id": 4, "name": "New User", "email": "new@example.com", "message": "User created successfully" }
+}
